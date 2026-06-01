@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as RoomsRouteImport } from './routes/rooms'
 import { Route as NatureRouteImport } from './routes/nature'
 import { Route as GalleryRouteImport } from './routes/gallery'
+import { Route as ContactRouteImport } from './routes/contact'
 import { Route as ActivitiesRouteImport } from './routes/activities'
 import { Route as IndexRouteImport } from './routes/index'
 
@@ -30,6 +31,11 @@ const GalleryRoute = GalleryRouteImport.update({
   path: '/gallery',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ActivitiesRoute = ActivitiesRouteImport.update({
   id: '/activities',
   path: '/activities',
@@ -44,6 +50,7 @@ const IndexRoute = IndexRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/activities': typeof ActivitiesRoute
+  '/contact': typeof ContactRoute
   '/gallery': typeof GalleryRoute
   '/nature': typeof NatureRoute
   '/rooms': typeof RoomsRoute
@@ -51,6 +58,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/activities': typeof ActivitiesRoute
+  '/contact': typeof ContactRoute
   '/gallery': typeof GalleryRoute
   '/nature': typeof NatureRoute
   '/rooms': typeof RoomsRoute
@@ -59,21 +67,36 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/activities': typeof ActivitiesRoute
+  '/contact': typeof ContactRoute
   '/gallery': typeof GalleryRoute
   '/nature': typeof NatureRoute
   '/rooms': typeof RoomsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/activities' | '/gallery' | '/nature' | '/rooms'
+  fullPaths:
+    | '/'
+    | '/activities'
+    | '/contact'
+    | '/gallery'
+    | '/nature'
+    | '/rooms'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/activities' | '/gallery' | '/nature' | '/rooms'
-  id: '__root__' | '/' | '/activities' | '/gallery' | '/nature' | '/rooms'
+  to: '/' | '/activities' | '/contact' | '/gallery' | '/nature' | '/rooms'
+  id:
+    | '__root__'
+    | '/'
+    | '/activities'
+    | '/contact'
+    | '/gallery'
+    | '/nature'
+    | '/rooms'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ActivitiesRoute: typeof ActivitiesRoute
+  ContactRoute: typeof ContactRoute
   GalleryRoute: typeof GalleryRoute
   NatureRoute: typeof NatureRoute
   RoomsRoute: typeof RoomsRoute
@@ -102,6 +125,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof GalleryRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/activities': {
       id: '/activities'
       path: '/activities'
@@ -122,6 +152,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ActivitiesRoute: ActivitiesRoute,
+  ContactRoute: ContactRoute,
   GalleryRoute: GalleryRoute,
   NatureRoute: NatureRoute,
   RoomsRoute: RoomsRoute,
