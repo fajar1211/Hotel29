@@ -80,11 +80,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "Red Earth Homestay — Homestay Alami dengan Nuansa Rustic di Singkawang" },
       { name: "description", content: "Homestay natural dengan dinding terakota merah, tanaman hijau menjalar, dan suasana hangat pedesaan. Cocok untuk pecinta alam." },
       { name: "author", content: "Red Earth Homestay" },
-      { property: "og:title", content: "Red Earth Homestay — Singkawang" },
-      { property: "og:description", content: "Homestay rustic dengan dinding terakota dan tanaman menjalar." },
+      { property: "og:title", content: "Red Earth Homestay — Homestay Alami dengan Nuansa Rustic di Singkawang" },
+      { property: "og:description", content: "Homestay natural dengan dinding terakota merah, tanaman hijau menjalar, dan suasana hangat pedesaan. Cocok untuk pecinta alam." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "Red Earth Homestay — Homestay Alami dengan Nuansa Rustic di Singkawang" },
+      { name: "twitter:description", content: "Homestay natural dengan dinding terakota merah, tanaman hijau menjalar, dan suasana hangat pedesaan. Cocok untuk pecinta alam." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/b78e4757-03c4-4178-945a-1991a38488d2/id-preview-919e1d73--970842bd-e718-405c-9d36-264f18bc0da5.lovable.app-1780383861296.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/b78e4757-03c4-4178-945a-1991a38488d2/id-preview-919e1d73--970842bd-e718-405c-9d36-264f18bc0da5.lovable.app-1780383861296.png" },
     ],
     links: [
       {
