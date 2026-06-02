@@ -81,20 +81,20 @@ function Index() {
             Tidur di pelukan
             <span className="block italic text-white/90">tanah merah</span>
           </h1>
-          <p className="mt-5 max-w-xl text-cream/90 text-base sm:text-lg">
+          <p className="mt-5 max-w-xl text-white/90 text-base sm:text-lg">
             Homestay rustic dengan dinding terakota, tanaman menjalar, dan
             udara hutan yang membuat napas terasa kembali utuh.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
               to="/rooms"
-              className="inline-flex items-center gap-2 rounded-full bg-terracotta text-primary-foreground px-6 py-3 text-sm font-medium hover:bg-terracotta-deep transition-colors shadow-lg"
+              className="inline-flex items-center gap-2 rounded-full bg-terracotta text-white px-6 py-3 text-sm font-medium hover:bg-terracotta-deep transition-colors shadow-lg"
             >
               Lihat Kamar →
             </Link>
             <Link
               to="/nature"
-              className="inline-flex items-center gap-2 rounded-full bg-cream/95 text-foreground px-6 py-3 text-sm font-medium hover:bg-cream transition-colors"
+              className="inline-flex items-center gap-2 rounded-full bg-white/95 text-foreground px-6 py-3 text-sm font-medium hover:bg-white transition-colors"
             >
               Jelajah Alam
             </Link>
