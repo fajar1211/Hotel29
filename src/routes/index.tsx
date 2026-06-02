@@ -74,27 +74,27 @@ function Index() {
         </div>
 
         <div className="relative max-w-7xl mx-auto px-5 sm:px-8 pt-20 sm:pt-28 pb-32 sm:pb-44">
-          <span className="inline-block text-xs tracking-[0.3em] uppercase text-cream/90 bg-terracotta-deep/70 px-3 py-1 rounded-full">
+          <span className="inline-block text-xs tracking-[0.3em] uppercase text-white/90 bg-terracotta-deep/70 px-3 py-1 rounded-full">
             Singkawang · Kalimantan Barat
           </span>
-          <h1 className="mt-5 font-serif-display text-4xl sm:text-6xl lg:text-7xl text-cream max-w-3xl leading-[1.05]">
+          <h1 className="mt-5 font-serif-display text-4xl sm:text-6xl lg:text-7xl text-white max-w-3xl leading-[1.05]">
             Tidur di pelukan
-            <span className="block italic text-clay">tanah merah</span>
+            <span className="block italic text-white/90">tanah merah</span>
           </h1>
-          <p className="mt-5 max-w-xl text-cream/90 text-base sm:text-lg">
+          <p className="mt-5 max-w-xl text-white/90 text-base sm:text-lg">
             Homestay rustic dengan dinding terakota, tanaman menjalar, dan
             udara hutan yang membuat napas terasa kembali utuh.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
               to="/rooms"
-              className="inline-flex items-center gap-2 rounded-full bg-terracotta text-primary-foreground px-6 py-3 text-sm font-medium hover:bg-terracotta-deep transition-colors shadow-lg"
+              className="inline-flex items-center gap-2 rounded-full bg-terracotta text-white px-6 py-3 text-sm font-medium hover:bg-terracotta-deep transition-colors shadow-lg"
             >
               Lihat Kamar →
             </Link>
             <Link
               to="/nature"
-              className="inline-flex items-center gap-2 rounded-full bg-cream/95 text-foreground px-6 py-3 text-sm font-medium hover:bg-cream transition-colors"
+              className="inline-flex items-center gap-2 rounded-full bg-white/95 text-foreground px-6 py-3 text-sm font-medium hover:bg-white transition-colors"
             >
               Jelajah Alam
             </Link>
